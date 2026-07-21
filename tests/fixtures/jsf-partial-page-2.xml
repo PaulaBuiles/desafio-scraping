@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<partial-response>
+  <changes>
+    <update id="formBuscador:spinner">
+      <![CDATA[<span class="rf-insp " id="formBuscador:spinner"><input name="formBuscador:spinner" value="2" /></span>]]>
+    </update>
+    <update id="formBuscador:data1">
+      <![CDATA[<span class="rf-ds " id="formBuscador:data1"><span class="rf-ds-nmb-btn rf-ds-act" id="formBuscador:data1_ds_2">2</span></span>]]>
+    </update>
+    <update id="formBuscador:panel">
+      <![CDATA[<div id="formBuscador:panel"><div class="rf-p " id="formBuscador:repeat:10:j_idt455"></div></div>]]>
+    </update>
+    <update id="javax.faces.ViewState">
+      <![CDATA[5220753902641620428:1488864234525290159]]>
+    </update>
+  </changes>
+</partial-response>
